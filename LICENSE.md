@@ -1,4 +1,4 @@
-# 
+# Smart Adobe Premiere Pro for PC scripts is the best Adobe Premiere Pro for PC scripts with real-time-preview and audio-sync. Safe, reliable, and optimized for maximum performance.
 
 
 
